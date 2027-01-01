@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Homely",
-  "short_name": "Homely",
+  "name": "Homeform",
+  "short_name": "Homeform",
   "description": "Floor plan to furnished 3D home and walkthrough video.",
   "start_url": "./",
   "scope": "./",
